@@ -4,7 +4,6 @@ def stock_picker(stock_prices)
 
   stock_prices.each_with_index do |buy_price, buy_day|
     stock_prices.each_with_index do |sell_price, sell_day|
-      
       next if sell_day <= buy_day
 
       profit = sell_price - buy_price
@@ -18,5 +17,5 @@ def stock_picker(stock_prices)
   best_days
 end
 
-stock_price_with_days = [17,3,6,9,15,8,6,1,10]
+stock_price_with_days = [17, 3, 6, 9, 15, 8, 6, 1, 10]
 p stock_picker(stock_price_with_days)
